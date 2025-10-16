@@ -1,16 +1,21 @@
 # ASP.NET Core
 bin/
 obj/
-*.user
-*.suo
-*.vs/
-*.vscode/
+
+# Visual Studio files
+.user
+.suo
+.vs/
+.vscode/
 
 # React / Node
-ClientReact/node_modules/
-ClientReact/build/
+clientreact/node_modules
+clientreact/build
+clientreact/.pnp
+clientreact/coverage
+
 
 # Logs and environment
-*.log
+.log
 .env
 .env.local
