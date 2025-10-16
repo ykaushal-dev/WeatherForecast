@@ -46,5 +46,13 @@ namespace WeatherForecastAPI.Controllers
             if (!_service.Delete(id)) return NotFound();
             return NoContent();
         }
+
+        [HttpGet("current/{city}")]
+        public async Task<IActionResult> GetCurrentWeatjer(string city, [FromServices] ExternalWeatherService external)
+        {
+            var data = await external.GetCurrentWeatherAsync(city);
+            if (data == null) return NotFound();
+            return Ok(data);
+        }
     }
 }

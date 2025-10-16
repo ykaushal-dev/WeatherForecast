@@ -1,9 +1,12 @@
+using WeatherForecastAPI.Services;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services
 builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+builder.Services.AddHttpClient<ExternalWeatherService>();
 
 var app = builder.Build();
 
