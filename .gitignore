@@ -1,0 +1,16 @@
+# ASP.NET Core
+bin/
+obj/
+*.user
+*.suo
+*.vs/
+*.vscode/
+
+# React / Node
+ClientReact/node_modules/
+ClientReact/build/
+
+# Logs and environment
+*.log
+.env
+.env.local

@@ -487,11 +487,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Yamod\\Desktop\\Weather app\\WeatherForecastAPI\\WeatherForecastAPI.csproj",
+      "projectUniqueName": "c:\\Users\\Yamod\\Desktop\\Weather app\\WeatherForecastAPI\\WeatherForecastAPI.csproj",
       "projectName": "WeatherForecastAPI",
-      "projectPath": "C:\\Users\\Yamod\\Desktop\\Weather app\\WeatherForecastAPI\\WeatherForecastAPI.csproj",
+      "projectPath": "c:\\Users\\Yamod\\Desktop\\Weather app\\WeatherForecastAPI\\WeatherForecastAPI.csproj",
       "packagesPath": "C:\\Users\\Yamod\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Yamod\\Desktop\\Weather app\\WeatherForecastAPI\\obj\\",
+      "outputPath": "c:\\Users\\Yamod\\Desktop\\Weather app\\WeatherForecastAPI\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Yamod\\AppData\\Roaming\\NuGet\\NuGet.Config"
